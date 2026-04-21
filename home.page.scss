@@ -1,0 +1,48 @@
+/* Grid de 3 columnas */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding: 10px;
+}
+
+/* Card estilo moderno */
+.card {
+  margin: 0;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  background: #ffffff;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* Imagen */
+.card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+/* Info */
+.info {
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Fecha */
+.info small {
+  color: #666;
+  font-size: 10px;
+}
+
+/* Input */
+ion-input {
+  font-size: 12px;
+  --padding-start: 5px;
+}

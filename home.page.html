@@ -1,0 +1,34 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Camera App</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <div class="grid">
+
+    <ion-card *ngFor="let photo of photos; let i = index" class="card">
+
+      <img [src]="photo.image" />
+
+      <div class="info">
+        <small>{{ photo.date }}</small>
+
+        <ion-input 
+          placeholder="Descripción..."
+          [(ngModel)]="photos[i].caption">
+        </ion-input>
+      </div>
+
+    </ion-card>
+
+  </div>
+
+  <ion-fab vertical="bottom" horizontal="end">
+    <ion-fab-button (click)="takePicture()">
+      <ion-icon name="camera"></ion-icon>
+    </ion-fab-button>
+  </ion-fab>
+
+</ion-content>
